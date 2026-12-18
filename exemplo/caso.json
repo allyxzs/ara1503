@@ -1,0 +1,12 @@
+{
+  "claim_brl": 6500.0,
+  "minimum_wage_brl": 1518.0,
+  "documents": {
+    "id": true,
+    "proof": true,
+    "evidence": true,
+    "settlement_attempt": false,
+    "witnesses": false
+  },
+  "evidence_items": 6
+}
