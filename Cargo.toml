@@ -1,0 +1,18 @@
+[package]
+name = "ara1503"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 1503 Small Claims Planner - local Juizado Especial preparation, no external crates. Educational only, does not replace a lawyer."
+license = "MIT"
+
+[lib]
+name = "ara1503"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara1503"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
